@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushi Enjoy - Sushi Mini Lezat & Terjangkau</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    },
+                    colors: {
+                        'primary-purple': '#8B5CF6',
+                        'secondary-purple': '#A78BFA',
+                        'light-purple': '#EDE9FE',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #8B5CF6 0%, #A78BFA 50%, #C4B5FD 100%);
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-purple-50 min-h-screen">
+    <!-- Header / Navbar -->
+    <nav class="glass-effect fixed w-full z-50 top-0 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-r from-primary-purple to-secondary-purple rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-utensils text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary-purple to-secondary-purple bg-clip-text text-transparent">
+                        Sushi Enjoy
+                    </span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#home" class="text-gray-700 hover:text-primary-purple font-medium transition-all duration-300">Home</a>
+                    <a href="#produk" class="text-gray-700 hover:text-primary-purple font-medium transition-all duration-300">Produk</a>
+                    <a href="#kontak" class="text-gray-700 hover:text-primary-purple font-medium transition-all duration-300">Kontak</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-primary-purple text-2xl">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-20 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="animate-fade-in">
+                <div class="inline-block bg-white/20 backdrop-blur-sm px-8 py-4 rounded-3xl mb-8">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                        Sushi Enjoy
+                    </h1>
+                    <p class="text-2xl md:text-3xl font-light mb-8 opacity-90">
+                        Sushi Mini Lezat & Terjangkau
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-2xl mx-auto">
+                        <a href="https://wa.me/6288297742832" target="_blank" 
+                           class="bg-white text-primary-purple px-10 py-4 rounded-2xl font-semibold text-lg hover:scale-105 transition-all duration-300 shadow-2xl">
+                            <i class="fab fa-whatsapp mr-2"></i>
+                            Pesan Sekarang
+                        </a>
+                        <div class="flex items-center space-x-6 text-xl opacity-80">
+                            <div class="flex items-center space-x-1">
+                                <i class="fas fa-clock"></i>
+                                <span>10.00 - 21.00</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Jl KS Tubun 3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 animate-slide-up">
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary-purple to-secondary-purple bg-clip-text text-transparent mb-6">
+                    Tentang Kami
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary-purple to-secondary-purple mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center animate-slide-up">
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">
+                        Sushi Enjoy - Cita Rasa Jepang dengan Sentuhan Lokal
+                    </h3>
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        Sushi Enjoy adalah usaha kuliner yang menyediakan berbagai macam sushi dengan 
+                        <strong>bahan segar</strong> dan <strong>harga terjangkau</strong>. Menyasar semua kalangan, 
+                        terutama anak muda dan keluarga, kami menawarkan cita rasa khas Jepang dengan sentuhan lokal.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 pt-8">
+                        <div class="text-center p-6 glass-effect rounded-2xl hover:scale-105 transition-all duration-300">
+                            <i class="fas fa-leaf text-3xl text-primary-purple mb-4"></i>
+                            <h4 class="font-semibold text-xl mb-2">Bahan Segar</h4>
+                            <p class="text-gray-600">Setiap hari selalu fresh</p>
+                        </div>
+                        <div class="text-center p-6 glass-effect rounded-2xl hover:scale-105 transition-all duration-300">
+                            <i class="fas fa-dollar-sign text-3xl text-primary-purple mb-4"></i>
+                            <h4 class="font-semibold text-xl mb-2">Harga Terjangkau</h4>
+                            <p class="text-gray-600">Mulai Rp2.000/pcs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="glass-effect p-12 rounded-3xl shadow-2xl hover:rotate-3 transition-all duration-500">
+                        <i class="fas fa-sushi-roll text-9xl text-primary-purple mx-auto block mb-8 opacity-75"></i>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="bg-gradient-to-br from-primary-purple to-secondary-purple rounded-xl p-4 text-white text-center">
+                                <div class="text-2xl font-bold">10</div>
+                                <div class="text-sm">Varian</div>
+                            </div>
+                            <div class="bg-gradient-to-br from-primary-purple to-secondary-purple rounded-xl p-4 text-white text-center">
+                                <div class="text-2xl font-bold">50+</div>
+                                <div class="text-sm">Pelanggan/Hari</div>
+                            </div>
+                            <div class="bg-gradient-to-br from-primary-purple to-secondary-purple rounded-xl p-4 text-white text-center">
+                                <div class="text-2xl font-bold">100%</div>
+                                <div class="text-sm">Halal</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produk" class="py-20 bg-gradient-to-b from-light-purple to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 animate-slide-up">
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary-purple to-secondary-purple bg-clip-text text-transparent mb-6">
+                    Daftar Produk
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Nikmati berbagai varian sushi mini dengan harga mulai Rp2.000 per pcs
+                </p>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary-purple to-secondary-purple mx-auto rounded-full mt-4"></div>
+            </div>
+
+            <!-- Single Products -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+                <div class="group">
+                    <div class="glass-effect rounded-3xl p-8 hover:scale-105 transition-all duration-500 shadow-xl group-hover:shadow-2xl">
+                        <div class="w-24 h-24 bg-gradient-to-br from-primary-purple to-secondary-purple rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:rotate-12 transition-all duration-500">
+                            <i class="fas fa-drumstick-bite text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 text-center mb-4 group-hover:text-primary-purple transition-all duration-300">
+                            Sushi Mini Original
+                        </h3>
+                        <p class="text-gray-600 text-center mb-6 leading-relaxed">
+                            Sushi kecil dengan isian nasi, telur, dan crab stick, cocok untuk camilan ringan.
+                        </p>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary-purple mb-2">Rp2.000</div>
+                            <span class="text-sm text-gray-500">/ pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="glass-effect rounded-3xl p-8 hover:scale-105 transition-all duration-500 shadow-xl group-hover:shadow-2xl">
+                        <div class="w-24 h-24 bg-gradient-to-br from-emerald-400 to-emerald-500 rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:rotate-12 transition-all duration-500">
+                            <i class="fas fa-seedling text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 text-center mb-4 group-hover:text-primary-purple transition-all duration-300">
+                            Sushi Mini Mentimun
+                        </h3>
+                        <p class="text-gray-600 text-center mb-6 leading-relaxed">
+                            Sushi segar dengan isian mentimun dan nasi, ringan dan menyegarkan.
+                        </p>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary-purple mb-2">Rp2.000</div>
+                            <span class="text-sm text-gray-500">/ pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="glass-effect rounded-3xl p-8 hover:scale-105 transition-all duration-500 shadow-xl group-hover:shadow-2xl">
+                        <div class="w-24 h-24 bg-gradient-to-br from-orange-400 to-orange-500 rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:rotate-12 transition-all duration-500">
+                            <i class="fas fa-hotdog text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 text-center mb-4 group-hover:text-primary-purple transition-all duration-300">
+                            Sushi Mini Sosis
+                        </h3>
+                        <p class="text-gray-600 text-center mb-6 leading-relaxed">
+                            Sushi dengan isian sosis gurih, disukai anak-anak dan remaja.
+                        </p>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary-purple mb-2">Rp2.500</div>
+                            <span class="text-sm text-gray-500">/ pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="glass-effect rounded-3xl p-8 hover:scale-105 transition-all duration-500 shadow-xl group-hover:shadow-2xl">
+                        <div class="w-24 h-24 bg-gradient-to-br from-yellow-400 to-yellow-500 rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:rotate-12 transition-all duration-500">
+                            <i class="fas fa-drumstick-bite text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 text-center mb-4 group-hover:text-primary-purple transition-all duration-300">
+                            Sushi Mini Ayam
+                        </h3>
+                        <p class="text-gray-600 text-center mb-6 leading-relaxed">
+                            Sushi isi ayam suwir berbumbu, rasa gurih dan lezat.
+                        </p>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary-purple mb-2">Rp2.500</div>
+                            <span class="text-sm text-gray-500">/ pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="glass-effect rounded-3xl p-8 hover:scale-105 transition-all duration-500 shadow-xl group-hover:shadow-2xl">
+                        <div class="w-24 h-24 bg-gradient-to-br from-red-400 to-red-500 rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:rotate-12 transition-all duration-500">
+                            <i class="fas fa-fish text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 text-center mb-4 group-hover:text-primary-purple transition-all duration-300">
+                            Sushi Mini Crab
+                        </h3>
+                        <p class="text-gray-600 text-center mb-6 leading-relaxed">
+                            Sushi dengan isian crab stick lebih banyak, rasa lebih nikmat.
+                        </p>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary-purple mb-2">Rp3.000</div>
+                            <span class="text-sm text-gray-500">/ pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="glass-effect rounded-3xl p-8 hover:scale-105 transition-all duration-500 shadow-xl group-hover:shadow-2xl">
+                        <div class="w-24 h-24 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:rotate-12 transition-all duration-500">
+                            <i class="fas fa-cheese text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 text-center mb-4 group-hover:text-primary-purple transition-all duration-300">
+                            Sushi Mini Keju
+                        </h3>
+                        <p class="text-gray-600 text-center mb-6 leading-relaxed">
+                            Perpaduan nasi sushi dengan isian keju yang creamy dan gurih.
+                        </p>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary-purple mb-2">Rp3.000</div>
+                            <span class="text-sm text-gray-500">/ pcs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paket Hemat -->
+            <div class="animate-slide-up">
+                <div class="text-center mb-16">
+                    <h3 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-primary-purple to-secondary-purple bg-clip-text text-transparent mb-4">
+                        Paket Hemat
+                    </h3>
+                    <p class="text-xl text-gray-600">Lebih hemat untuk pembelian dalam jumlah besar</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="group glass-effect rounded-3xl p-10 hover:scale-105 transition-all duration-500 shadow-xl hover:shadow-2xl border-4 border-primary-purple/20">
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary-purple to-secondary-purple rounded-2xl mx-auto mb-8 flex items-center justify-center text-2xl text-white">
+                            10
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 text-center mb-6 group-hover:text-primary-purple">
+                            Paket Hemat 10 pcs
+                        </h4>
+                        <p class="text-gray-600 text-center mb-8 leading-relaxed">
+                            Campuran berbagai varian sushi mini, cocok untuk camilan sendiri.
+                        </p>
+                        <div class="text-4xl font-bold text-primary-purple text-center mb-6">Rp20.000</div>
+                        <span class="text-sm text-gray-500 block text-center">Hemat 20%</span>
+                    </div>
+
+                    <div class="group glass-effect rounded-3xl p-10 hover:scale-105 transition-all duration-500 shadow-xl hover:shadow-2xl border-4 border-primary-purple/30 relative">
+                        <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                            <div class="bg-gradient-to-r from-primary-purple to-secondary-purple text-white px-6 py-2 rounded-xl text-lg font-bold shadow-lg">
+                                TERLARIS
+                            </div>
+                        </div>
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary-purple to-secondary-purple rounded-2xl mx-auto mb-8 flex items-center justify-center text-2xl text-white">
+                            20
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 text-center mb-6 group-hover:text-primary-purple">
+                            Paket Hemat 20 pcs
+                        </h4>
+                        <p class="text-gray-600 text-center mb-8 leading-relaxed">
+                            Pilihan lebih banyak dengan harga lebih hemat, cocok untuk berbagi.
+                        </p>
+                        <div class="text-4xl font-bold text-primary-purple text-center mb-6">Rp38.000</div>
+                        <span class="text-sm text-gray-500 block text-center">Hemat 25%</span>
+                    </div>
+
+                    <div class="group glass-effect rounded-3xl p-10 hover:scale-105 transition-all duration-500 shadow-xl hover:shadow-2xl border-4 border-primary-purple/20">
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary-purple to-secondary-purple rounded-2xl mx-auto mb-8 flex items-center justify-center text-2xl text-white">
+                            50
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 text-center mb-6 group-hover:text-primary-purple">
+                            Paket Hemat 50 pcs
+                        </h4>
+                        <p class="text-gray-600 text-center mb-8 leading-relaxed">
+                            Paket besar untuk acara atau kumpul bersama teman dan keluarga.
+                        </p>
+                        <div class="text-4xl font-bold text-primary-purple text-center mb-6">Rp90.000</div>
+                        <span class="text-sm text-gray-500 block text-center">Hemat 30%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="py-20 glass-effect">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-slide-up">
+            <div class="mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary-purple to-secondary-purple bg-clip-text text-transparent mb-6">
+                    Hubungi Kami
+                </h2>
+                <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                    Siap melayani pesanan Anda setiap hari dari pukul 10.00 - 21.00 WIB
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="flex items-center space-x-4 p-6 glass-effect rounded-2xl hover:scale-105 transition-all duration-300">
+                        <div class="w-16 h-16 bg-gradient-to-r from-primary-purple to-secondary-purple rounded-2xl flex items-center justify-center text-2xl text-white">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-xl text-gray-800">Pemilik</h4>
+                            <p class="text-gray-600">Rasya Radit</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4 p-6 glass-effect rounded-2xl hover:scale-105 transition-all duration-300">
+                        <div class="w-16 h-16 bg-gradient-to-r from-primary-purple to-secondary-purple rounded-2xl flex items-center justify-center text-2xl text-white">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-xl text-gray-800">Alamat</h4>
+                            <p class="text-gray-600">Jl KS Tubun 3, dekat Rumah Sakit Bakti Mulia</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4 p-6 glass-effect rounded-2xl hover:scale-105 transition-all duration-300">
+                        <div class="w-16 h-16 bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-2xl flex items-center justify-center text-2xl text-white">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-xl text-gray-800">WhatsApp</h4>
+                            <p class="text-gray-600 font-semibold">0882 9774 2832</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4 p-6 glass-effect rounded-2xl hover:scale-105 transition-all duration-300">
+                        <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center text-2xl text-white">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-xl text-gray-800">Email</h4>
+                            <p class="text-gray-600">acajr8944@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-effect p-12 rounded-3xl shadow-2xl hover:scale-105 transition-all duration-500">
+                    <a href="https://wa.me/6288297742832?text=Saya%20ingin%20pesan%20Sushi%20Enjoy%20*%0AProduk%3A%0AJumlah%3A%0Alokasi%3A" 
+                       target="_blank" 
+                       class="block w-full bg-gradient-to-r from-primary-purple to-secondary-purple text-white text-center py-8 px-6 rounded-2xl text-xl font-bold hover:from-purple-600 hover:to-purple-700 transition-all duration-300 shadow-2xl hover:shadow-3xl transform hover:-translate-y-2">
+                        <i class="fab fa-whatsapp text-3xl mb-4 block"></i>
+                        <span>PESAN VIA WHATSAPP</span>
+                        <p class="text-sm mt-2 opacity-90">(Klik untuk chat langsung)</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-20 pt-12 border-t-2 border-primary-purple/20">
+                <p class="text-gray-600 text-lg">
+                    © 2024 Sushi Enjoy. Semua hak dilindungi. 
+                    <br class="md:hidden">Buka setiap hari 10.00 - 21.00 WIB
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button Mobile -->
+    <a href="https://wa.me/6288297742832" class="fixed md:hidden bottom-6 right-6 z-50">
+        <div class="w-16 h-16 bg-emerald-500 hover:bg-emerald-600 text-white rounded-2xl shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition-all duration-300 animate-pulse">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-xl', 'bg-white/90');
+            } else {
+                nav.classList.remove('shadow-xl', 'bg-white/90');
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-slide-up, .animate-fade-in').forEach(el => {
+            el.style.animationPlayState = 'paused';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
